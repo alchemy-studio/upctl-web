@@ -6,3 +6,17 @@ public/favicon.ico
 public/icon-192.png
 .env.production
 !.env.example
+
+# agent-config gitignore gate
+logs/
+graphify-out/
+.claude-mem/
+__pycache__/
+*.pyc
+temp_args.json
+ERROR.md
+%SystemDrive%/
+%USERPROFILE%/
+.DS_Store
+Thumbs.db
+.project-memory-backups/

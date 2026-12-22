@@ -1,1 +1,1 @@
-../plan_skills/projects/upctl-web.md
+@AGENTS.md
