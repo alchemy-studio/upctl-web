@@ -8,7 +8,7 @@
 
 ```bash
 pnpm install
-pnpm run build:moicen
+pnpm run build
 ```
 
 - 说明：[`README.md`](README.md)

@@ -19,13 +19,13 @@
 
 ```bash
 pnpm install
-pnpm run dev:moicen  # 开发模式 (moicen 测试环境)
+pnpm run dev  # 开发模式
 ```
 
 ## 构建
 
 ```bash
-pnpm run build:moicen  # moicen 测试环境构建
+pnpm run build
 ```
 
 ## 部署
